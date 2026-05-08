@@ -1,0 +1,6 @@
+name: anarchyutilsx
+version: '${version}'
+
+main: me.toplib.anarchyutilsx.AnarchyUtilsX
+api-version: '1.18'
+load: POSTWORLD
